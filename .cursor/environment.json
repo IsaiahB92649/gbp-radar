@@ -1,0 +1,4 @@
+{
+  "name": "gbp-radar",
+  "install": "[ ! -d '/agent/repos/gbp-radar' ] || cd '/agent/repos/gbp-radar' || exit $?\ntest -f README.md\nprintf 'gbp-radar install ok\\n'"
+}
